@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ site_info.title }}</title>
+</head>
+<body>
+
+    {% if site_info.logo %}
+        <img src="{{ site_info.logo.url }}" width="200">
+    {% endif %}
+
+    <h1>{{ site_info.title }}</h1>
+    <p>{{ site_info.description }}</p>
+
+    <hr>
+
+    <p><strong>Телефон:</strong> {{ site_info.phone_number }}</p>
+    <p><strong>Email:</strong> {{ site_info.email }}</p>
+    <p><strong>Адрес:</strong> {{ site_info.address }}</p>
+
+</body>
+</html>
